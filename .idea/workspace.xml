@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b6dda601-47df-4304-ad87-3ff3ba087d30" name="Changes" comment=".">
-      <change afterPath="$PROJECT_DIR$/exercise1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,20 +39,20 @@
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000001858871095" />
-      <entry key="S10" value="1.0006559931311165" />
-      <entry key="S30" value="1.354104867177232" />
-      <entry key="S60" value="3.6742639646059496" />
-      <entry key="M2" value="11.831664856207132" />
-      <entry key="M5" value="37.81175715584739" />
-      <entry key="M10" value="64.57966116682286" />
-      <entry key="M15" value="79.00961326032865" />
-      <entry key="M30" value="97.91849796541744" />
-      <entry key="H1" value="109.55695095938437" />
-      <entry key="H2" value="116.03391172910571" />
-      <entry key="H4" value="119.45325160244985" />
-      <entry key="D1" value="122.39980040893543" />
-      <entry key="W1" value="122.91403193307289" />
+      <entry key="S5" value="1.00000000652872" />
+      <entry key="S10" value="1.000114244465443" />
+      <entry key="S30" value="1.0771003474354213" />
+      <entry key="S60" value="1.4205528356118022" />
+      <entry key="M2" value="2.920172178380307" />
+      <entry key="M5" value="16.70832623088033" />
+      <entry key="M10" value="42.36440447314505" />
+      <entry key="M15" value="59.88346152317704" />
+      <entry key="M30" value="86.12853177890531" />
+      <entry key="H1" value="103.95507651320311" />
+      <entry key="H2" value="114.38818013792431" />
+      <entry key="H4" value="120.03814434436511" />
+      <entry key="D1" value="124.98392432218846" />
+      <entry key="W1" value="125.85428655102022" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -74,23 +74,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4138611784215866E-5" />
-      <entry key="MS500" value="0.10717200457927145" />
-      <entry key="S2" value="0.572163749088398" />
-      <entry key="S5" value="0.7998494222123108" />
-      <entry key="S10" value="0.8949882286774006" />
-      <entry key="S30" value="1.3141859701065766" />
-      <entry key="S60" value="3.6352942620855586" />
-      <entry key="M2" value="11.766306796319839" />
-      <entry key="M5" value="37.71985550999207" />
-      <entry key="M10" value="64.4993523425275" />
-      <entry key="M15" value="78.94379015909281" />
-      <entry key="M30" value="97.87758022901232" />
-      <entry key="H1" value="109.53403970180747" />
-      <entry key="H2" value="116.02177550772842" />
-      <entry key="H4" value="119.44700409181013" />
-      <entry key="D1" value="122.39873341405125" />
-      <entry key="W1" value="122.9138788637227" />
+      <entry key="MS100" value="0.9265880618903709" />
+      <entry key="MS500" value="0.9848664428955506" />
+      <entry key="S2" value="0.9961949481330542" />
+      <entry key="S5" value="0.9984762448243781" />
+      <entry key="S10" value="0.999351962522029" />
+      <entry key="S30" value="1.0768189979155685" />
+      <entry key="S60" value="1.4200645687871876" />
+      <entry key="M2" value="2.9143241269913736" />
+      <entry key="M5" value="16.673584760007213" />
+      <entry key="M10" value="42.31503844391849" />
+      <entry key="M15" value="59.83587254251546" />
+      <entry key="M30" value="86.093735801955" />
+      <entry key="H1" value="103.93394557160468" />
+      <entry key="H2" value="114.37652328530558" />
+      <entry key="H4" value="120.03202057048158" />
+      <entry key="D1" value="124.9828606202881" />
+      <entry key="W1" value="125.85413351097898" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -325,7 +325,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1784278769520</updated>
-      <workItem from="1784278770586" duration="1534000" />
+      <workItem from="1784278770586" duration="1739000" />
     </task>
     <task id="LOCAL‎-00001" summary=".">
       <option name="closed" value="true" />
@@ -335,7 +335,15 @@
       <option name="project" value="LOCAL‎" />
       <updated>1784278858396</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL‎-00002" summary=".">
+      <option name="closed" value="true" />
+      <created>1784280318349</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL‎-00002" />
+      <option name="project" value="LOCAL‎" />
+      <updated>1784280318349</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -344,17 +352,6 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="." />
     <option name="LAST_COMMIT_MESSAGE" value="." />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/main.py</url>
-          <line>8</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/homework16_7$exercise1.coverage" NAME="exercise1 Coverage Results" MODIFIED="1784280271520" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
